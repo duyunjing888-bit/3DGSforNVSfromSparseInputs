@@ -1,0 +1,4 @@
+# ninja log v7
+1	12032	1752021804395652291	/root/autodl-tmp/WorkSpace/EAP-GS/submodules/simple-knn/build/temp.linux-x86_64-cpython-38/simple_knn.o	6b5b1b775d6793c0
+0	22192	1752021804395652291	/root/autodl-tmp/WorkSpace/EAP-GS/submodules/simple-knn/build/temp.linux-x86_64-cpython-38/ext.o	8c4574042f8bb0aa
+1	40499	1752021804395652291	/root/autodl-tmp/WorkSpace/EAP-GS/submodules/simple-knn/build/temp.linux-x86_64-cpython-38/spatial.o	a2177c2d1021c0b8
