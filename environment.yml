@@ -1,4 +1,4 @@
-name: EAP-GS
+name: GSProject
 channels:
   - pytorch
   - conda-forge
