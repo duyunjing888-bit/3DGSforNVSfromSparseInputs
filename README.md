@@ -21,7 +21,7 @@ conda install colmap=3.9.1
 
 步骤1<br>
 
-如何获取EAP-GS精细点云请参考[EAP-GS](https://github.com/Osierddr/EAP-GS)(额外注意我们将run_colmap.py重命名为colmap_sparse.py)<br>
+如何获取EAP-GS精细点云请参考[EAP-GS](https://github.com/Osierddr/EAP-GS)(注意我们将run_colmap.py重命名为了colmap_sparse.py)<br>
 
 步骤2<br>
 
