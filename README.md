@@ -1,6 +1,6 @@
 # 面向稀疏输入的三维高斯溅射新视图合成方法
 
-> 官方代码库 |
+> 官方代码库 | 计算机应用研究
 
 ![Pipeline](https://github.com/duyunjing888-bit/3DGSforNVSfromSparseInputs/raw/master/assets/pipline.png)
 
